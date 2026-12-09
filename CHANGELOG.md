@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.6.3] - 2026-12-08
+
+### Changed
+- Tested up to WordPress 7.2 (WooCommerce stays at 11.3: 11.4 is not out yet). Checked against the WordPress 7.2 changes that touch plugins (SVG admin menu and admin bar icons, jQuery Migrate 3.6 ahead of jQuery 4, script loader and REST API changes, client-side media processing).
+
+---
+
 ## [1.6.2] - 2026-11-17
 
 ### Changed
