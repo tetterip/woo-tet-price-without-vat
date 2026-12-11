@@ -23,6 +23,7 @@ woo-tet-price-without-vat/
 │   └── ttrp.svg                    # Settings footer logo
 ├── languages/                      # .pot + el .po/.mo (text domain: price-without-vat)
 ├── tests/run.php                   # Zero-dependency unit tests (php tests/run.php)
+├── tests/blocks-js.test.mjs        # pwv-blocks.js subtotal format with a fake wc.blocksCheckout (node)
 ├── build.sh                        # git archive zip builder
 └── .github/workflows/release.yml   # tag v* -> build -> GitHub release
 ```
@@ -123,7 +124,7 @@ in-dashboard updates to return info.
 
 ## Testing
 
-`php tests/run.php` — covers `ttrp_pwv_user_matches()` and the `ttrp_pwv_lines_markup()`
+`php tests/run.php` and `node tests/blocks-js.test.mjs` (CI: `.github/workflows/tests.yml`) — covers `ttrp_pwv_user_matches()` and the `ttrp_pwv_lines_markup()`
 output assembly. Run `php -l` and `phpcs` (shared ruleset + this plugin's prefix file)
 before releasing.
 
@@ -137,4 +138,4 @@ Proposals from a suite-wide review, **not yet approved or scheduled** — discus
 4. **Per-role tax display** — make excl. VAT the *main* price for chosen roles (wholesale), incl. VAT for everyone else, instead of only adding a second line.
 5. **Exclusions** — hide the dual price for selected products / categories.
 6. **Quantity-aware product page** — update both prices live when the quantity changes.
-- **Tests + CI (suite item S1)** — `tests/run.php` already exists (24 tests); add `.github/workflows/tests.yml` (PHP lint + `php tests/run.php` on 7.4 / 8.1 / 8.2) as in `woo-tet-acs-tracking`.
+- ~~Tests + CI (suite item S1)~~ — CI + JS test added in 1.6.4.

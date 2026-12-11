@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.6.4] - 2026-12-11
+
+### Added
+- GitHub Actions workflow: PHP lint and `php tests/run.php` on PHP 7.4 / 8.2 / 8.4, a JavaScript syntax check and a new test for the block cart / checkout subtotal format (`node tests/blocks-js.test.mjs`: suffix and complementary line per tax-display mode, the incl/excl and cart/checkout toggles, lines without data).
+
+### Changed
+- `tests/` is no longer included in the release zip.
+
+---
+
 ## [1.6.3] - 2026-12-08
 
 ### Changed
